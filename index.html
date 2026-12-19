@@ -3,53 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Apertura portone</title>
-</head>
-
-<body>
-  <h3>Sto aprendo il portone…</h3>
-
+  <meta http-equiv="refresh" content="0; url=https://infocomfyhost-boop.github.io/colosseo-13/" />
+  <title>Reindirizzamento</title>
   <script>
-    const SERVER_URI = "https://shelly-234-eu.shelly.cloud";
-    const AUTH_KEY   = "M2MyYzlkdWlk31BD5EF51539AF8EE7F0F0EB878D2D73D8A9BA8A81C1AF74156E41C40D90B39D82BC0DAAA55283D3";
-    const DEVICE_ID  = "78ee4cc7fbdc";
-
-    fetch(
-      `${SERVER_URI}/v2/devices/api/set/switch?auth_key=${encodeURIComponent(AUTH_KEY)}`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          id: DEVICE_ID,
-          channel: 0,
-          on: true,
-          toggle_after: 1
-        })
-      }
-    )
-    .then(async response => {
-
-      const testo = await response.text();
-
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}: ${testo}`);
-      }
-
-      document.body.innerHTML =
-        "<h2>✅ Door opened</h2>" +
-        "<p>Welcome to Roma from Key&Stay!</p>";
-
-    })
-    .catch(error => {
-
-      document.body.innerHTML =
-        "<h2>❌ Errore</h2>" +
-        "<p>" + error.message + "</p>";
-
-    });
+    window.location.replace("https://infocomfyhost-boop.github.io/colosseo-13/");
   </script>
-
+</head>
+<body>
+  <p>Reindirizzamento in corso…</p>
+  <p><a href="https://infocomfyhost-boop.github.io/colosseo-13/">Apri il nuovo link</a></p>
 </body>
 </html>
